@@ -1,0 +1,10 @@
+/* Global styles */
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
